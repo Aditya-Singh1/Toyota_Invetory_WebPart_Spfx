@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "toyota-inventory-client-side-solution",
+    "id": "ef15d069-2611-4e3f-a710-30573055a0d2",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "toyota-inventory description"
+      },
+      "longDescription": {
+        "default": "toyota-inventory description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "toyota-inventory Feature",
+        "description": "The feature that activates elements of the toyota-inventory solution.",
+        "id": "0e460a41-377f-499e-bd3f-1721646a108c",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/toyota-inventory.sppkg"
+  }
+}

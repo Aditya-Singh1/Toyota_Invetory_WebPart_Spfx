@@ -1,0 +1,104 @@
+.toyotaDashboard {
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* ADD NEW CAR BOX */
+.addBox {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.addBox input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 180px;
+}
+
+.addBox button {
+  background-color: #107c10;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.addBox button:hover {
+  background-color: #0b6a0b;
+}
+
+/* SEARCH BOX */
+.search {
+  padding: 8px;
+  width: 300px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* TABLE */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background-color: #f3f2f1;
+  padding: 10px;
+  border-bottom: 1px solid #edebe9;
+  text-align: left;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #edebe9;
+}
+
+/* STATUS COLORS */
+.statusAvailable {
+  color: #107c10;
+  font-weight: 600;
+}
+
+.statusBooked {
+  color: #a80000;
+  font-weight: 600;
+}
+
+.statusOut {
+  color: #605e5c;
+  font-weight: 600;
+}
+
+/* ACTION BUTTONS */
+.table button {
+  margin-right: 6px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.table button:hover {
+  opacity: 0.85;
+}
+
+.bookButton {
+  background-color: #0078d4;
+  color: #ffffff;
+}
+
+.disabledText {
+  color: #a19f9d;
+}

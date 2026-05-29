@@ -1,0 +1,6 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "initialPage": "https://sczgh.sharepoint.com/sites/Toyota_Dealer_Portal/SitePages/Toyota-Dashboard.aspx?debugManifestsFile=https://localhost:4321/temp/build/manifests.js"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "toyota-dashboard-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/toyotaDashboard/ToyotaDashboardWebPart.js",
+          "manifest": "./src/webparts/toyotaDashboard/ToyotaDashboardWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ToyotaDashboardWebPartStrings": "lib/webparts/toyotaDashboard/loc/{locale}.js"
+  }
+}
